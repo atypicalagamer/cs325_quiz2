@@ -1,8 +1,7 @@
 # cs325_quiz2
 
 # This program is a simple calculator program!
-# To use it, just enter a number that corresponds with the operation you want to use,
-# enter the numbers of your choice, and then watch your results appear!
+# To use it, just enter a number that corresponds with the operation you want to use (addition, subtraction, multiplication, division), enter the numbers of your choice, and then watch your results appear!
 
 # To run the program (using Windows and Visual Studio Code),
 #   1. Make sure Conda/Miniconda/Python is installed
